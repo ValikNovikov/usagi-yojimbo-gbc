@@ -4,6 +4,8 @@
 
 An unofficial, non-commercial fan-port development showcase for *Samurai Warrior: The Battles of Usagi Yojimbo* (1988).
 
+> From a cassette tape in my older brother's Commodore 64 to a cartridge in my own Game Boy Color, decades later.
+
 ## A childhood memory
 
 When I was a little kid, my older brother had a Commodore 64. One day, he loaded a game from a cassette tape for me. That game was Samurai Warrior: The Battles of Usagi Yojimbo — the very first video game I ever played.
