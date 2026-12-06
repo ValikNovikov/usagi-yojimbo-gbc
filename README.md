@@ -148,6 +148,23 @@ AddressSanitizer and UndefinedBehaviorSanitizer.
 The standalone SRAM demonstration also compiled
 successfully with GBDK 4.5.0.
 
+
+## Full game source and reproducible build
+
+The complete V22.4 buildable source package is
+located in the [game directory](game/).
+
+- 122 C source files.
+- 74 header files.
+- 44 banked resource files.
+- Native Game Boy Color engine.
+- GBDK 4.5.0 and SDCC 4.5.1.
+- Byte-for-byte reproducible 1 MiB ROM.
+- Persistent SRAM save system.
+
+Build instructions are available in
+[game/README.md](game/README.md).
+
 ## Read the engineering story
 
 - [Development diary](DEVLOG.md) — from C64 reverse engineering to the final hardware-tested candidate.
@@ -158,13 +175,23 @@ successfully with GBDK 4.5.0.
 
 ## Scope of this repository
 
-This is a documentation-first technical showcase, not a downloadable game or a complete buildable source distribution. The private implementation depends on recovered third-party game content. No game ROM, original assets, extracted data or private research files are included. Standalone engineering examples may be added only after provenance and licensing review.
+This repository contains the V22.4 buildable source
+package, technical documentation, development history,
+standalone engineering examples and automated tests.
 
-All 18 area entries have been tested in fixtures, but a complete uninterrupted title-to-ending run and a second-emulator pass are not yet documented. Physical hardware testing is an owner-reported acceptance result, not a claim of exhaustive verification.
+The original Commodore 64 executable, raw memory dumps
+and private research archives are excluded.
 
-The project used ChatGPT and Codex for AI-assisted engineering, alongside manual testing, debugging, test design and evaluation of results.
+This is an unofficial, non-commercial fan adaptation.
+Third-party game content remains subject to the rights
+of its respective owners.
 
-This is an unofficial tribute. No affiliation with or endorsement by the original creators or rights holders is claimed.
+The MIT license applies only to the explicitly licensed
+independent engineering examples and host test runner.
+
+Public distribution of the complete ROM and recovered
+game resources remains pending rights clearance.
+
 
 ## Licensing
 
@@ -182,7 +209,7 @@ It does not grant rights to the original Samurai Warrior
 game, Usagi Yojimbo characters, trademarks, graphics,
 music, dialogue, or other third-party intellectual property.
 
-The full game ROM and recovered original game assets
-are not distributed in this repository.
+The complete source package contains recovered game resources.
+These resources are not covered by the MIT License.
 
 This is an unofficial, non-commercial fan project.

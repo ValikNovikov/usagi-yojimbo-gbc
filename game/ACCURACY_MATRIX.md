@@ -1,0 +1,16 @@
+# Accuracy matrix
+
+| System | Evidence level | Result and remaining scope |
+| --- | --- | --- |
+| CGB boot, UI and ROM banking | Reproducible V22.4 build and PyBoy | V22.4 passes cartridge checksums, linker bounds, cold-boot Continue, startup selection and Game Over START. V22.4 awaits physical verification |
+| Persistent checkpoints | V22.3 gameplay SAVE and LOAD owner-tested on OLED GBC, V22.4 compatibility verified in PyBoy | V22.4 loads SRAM written by V22.3, restores 9 HP and preserves both records across New Game and death |
+| Graphics and portraits | Host and V17.5 hardware verified | 207 graphics keys and four dynamic mood uploads. V19.1 uses a fixed dark-blue, black and white portrait palette. V17.5 remains the hardware baseline |
+| World and NPC data | Differential host coverage, isolated native runtime | All 18 area definitions and 117 spawn records checked. All 18 entered and ran in PyBoy fixtures. Six bounded host scenarios per spawn record ran without interpreter stops |
+| Routes and special events | Partial controller coverage | Normal and alternate gates pass 324 original comparisons. Independent controller replays reach area 11 via 1 → 5 → 6 → 15 → 10 → 14 → 11 and area 2 via 1 → 2. Full campaign and all alternate routes remain unverified |
+| Dialogue | Partial access verification | All 42 decode and preserve text across pages. 14 different selectors observed in current PyBoy controller and area-entry runs. V19.1 uses the stable bottom Window and the persistent Usagi portrait. Later branches and remaining selector access are open |
+| Actor and scenario commands | Differential and bounded fixtures | Added NPC $59/$64 handlers and player reactions $08/$09/$0A/$10. Existing combat, movement, jump, hit reactions and notification tests pass. V20.2 matches the C64 bounty hunter’s approach branches, graphics and viewport cull. Operand coverage and guarded native calls remain partial |
+| Enemy threat HUD | Hardware approved on V17.5, emulator regression | Hostile-only portrait and bar, stable selection, and V19 first-contact smoke pass |
+| NPC transactions and economy | Controller and differential fixtures | Title-to-merchant payment reduced RYO from 3 to 2 and increased KARMA from 000002 to 000012. Area 7 entry fixture bought food under controller input and restored HP from 9 to 13 |
+| Audio | Hardware accepted, approximate synthesis | V18 closed on 15 captured streams and measured PAL-rate timer behavior. APU timbre differs from SID. Cue 16 has no local extracted stream |
+| Pacing, OAM and scroll | V21.1 PyBoy and V17.5 physical baseline | V21.1 passed the DMA deadline, offscreen ring, sprite budget and cached OBJ transfer checks. Busy scenes still miss publication deadlines |
+| Death, ending and restart | Controller and isolated terminal fixtures | V22.4 START returns from Game Over to startup selection. Controller death followed by Continue restores the checkpoint. The C64 death path shows its high-score table. A controller replay starting in area 16 cleared the final encounter and entered area 17. Area 17 ran its terminal event and showed the native results Window and Start restart. Original high-score presentation and a continuous ending playthrough are open |

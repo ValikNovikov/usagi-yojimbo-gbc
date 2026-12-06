@@ -1,0 +1,15 @@
+/build/
+/.venv/
+/reference/
+/checkpoints/
+*.gbc
+*.gb
+*.map
+*.noi
+*.ihx
+*.rel
+*.o
+*.sav
+*.sym
+__pycache__/
+.DS_Store

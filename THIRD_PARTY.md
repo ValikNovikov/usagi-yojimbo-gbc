@@ -1,11 +1,60 @@
-# Third-party content and publication scope
+# Third-party content and licensing
 
-This repository documents an unofficial, non-commercial fan project. It contains newly written explanatory documentation only at this stage.
+## Project status
 
-The private project uses original or reconstructed graphics, maps, actor scripts, dialogue and audio from the C64 game, including data embedded in C source files. These materials, original disk images, disassemblies, decompilation output, RAM dumps, generated game ROMs, screenshots and private development histories are excluded from this initial export.
+Usagi Yojimbo GBC is an unofficial, non-commercial
+fan adaptation of Samurai Warrior: The Battles of
+Usagi Yojimbo (1988).
 
-Transforming or reconstructing an asset does not establish permission to redistribute it. No claim of ownership or license over the original game or characters is made.
+This project is a personal tribute to the original
+game and its creators.
 
-Before including any standalone code, confirm provenance, dependencies and licensing terms. Before including screenshots or video, review visible content, metadata and applicable rights. The full game is not offered as a buildable public source release.
+## Original game content
 
-No open-source license has yet been selected for this documentation. No third-party rights are granted by this repository. Tool names are descriptive references; no tool binaries or dependencies are bundled.
+The Game Boy Color adaptation contains reconstructed
+or adapted graphics, maps, actor scripts, dialogue,
+music and other elements from the original game.
+
+All third-party intellectual property remains the
+property of its respective rights holders.
+
+No ownership of the original game, characters,
+trademarks, graphics or music is claimed.
+
+## Independently developed components
+
+The following standalone engineering examples
+are distributed under the MIT License:
+
+- Frame Phase Scheduler.
+- Pause State Machine.
+- Persistent Checkpoint Storage.
+- Associated standalone tests and host test runner.
+
+See LICENSES/MIT.txt.
+
+The MIT License does not apply to third-party
+game assets or the complete game as a whole.
+
+## Source and ROM distribution
+
+The V22.4 source package is prepared for reproducible
+compilation using GBDK 4.5.0 and SDCC 4.5.1.
+
+Original C64 executables, raw memory dumps,
+disassembly archives and private research materials
+are excluded.
+
+Public distribution of reconstructed third-party
+assets and the complete ROM remains pending
+appropriate rights clearance.
+
+The project is not affiliated with or endorsed by
+the original game creators or rights holders.
+
+## Commercial status
+
+This project was developed as a personal,
+non-commercial retro-gaming preservation tribute.
+
+No payment, advertising or monetization is intended.
