@@ -20,3 +20,7 @@ integrated graphical overlay.
 From the repository root:
 
     ./run-tests.sh
+
+## License
+
+MIT License. See [LICENSE](LICENSE).

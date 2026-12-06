@@ -33,3 +33,7 @@ music, maps or dialogue data.
 
 Host-side tests and standalone GBDK compilation passed.
 Physical power-loss recovery testing remains unverified.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).

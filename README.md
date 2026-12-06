@@ -1,5 +1,13 @@
 # Usagi Yojimbo — Game Boy Color
 
+[![Native C Tests](https://github.com/ValikNovikov/usagi-yojimbo-gbc/actions/workflows/tests.yml/badge.svg)](https://github.com/ValikNovikov/usagi-yojimbo-gbc/actions/workflows/tests.yml)
+[![Code License](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSES/MIT.txt)
+![Platform](https://img.shields.io/badge/Platform-Game%20Boy%20Color-purple)
+![Language](https://img.shields.io/badge/Language-C-blue)
+![Toolchain](https://img.shields.io/badge/GBDK-4.5.0-orange)
+![Candidate](https://img.shields.io/badge/Candidate-V22.4-green)
+
+
 **The game that started it all.**
 
 An unofficial, non-commercial fan-port development showcase for *Samurai Warrior: The Battles of Usagi Yojimbo* (1988).
@@ -157,3 +165,24 @@ All 18 area entries have been tested in fixtures, but a complete uninterrupted t
 The project used ChatGPT and Codex for AI-assisted engineering, alongside manual testing, debugging, test design and evaluation of results.
 
 This is an unofficial tribute. No affiliation with or endorsement by the original creators or rights holders is claimed.
+
+## Licensing
+
+The independently developed engineering examples in
+`examples/frame-phase`, `examples/pause-state`, and
+`examples/checkpoint-storage`, together with the original
+host test runner, are available under the MIT License.
+
+See [MIT License](LICENSES/MIT.txt).
+
+This license applies only to the independently developed
+code and its associated example documentation.
+
+It does not grant rights to the original Samurai Warrior
+game, Usagi Yojimbo characters, trademarks, graphics,
+music, dialogue, or other third-party intellectual property.
+
+The full game ROM and recovered original game assets
+are not distributed in this repository.
+
+This is an unofficial, non-commercial fan project.

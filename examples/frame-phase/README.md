@@ -20,3 +20,7 @@ and 27,431 simulation ticks.
 From the repository root:
 
     ./run-tests.sh
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
