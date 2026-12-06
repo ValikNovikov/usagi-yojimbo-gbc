@@ -48,6 +48,28 @@ The private V22.4 candidate is a native CGB implementation built with C and GBDK
 | Saves | Two alternating 28-byte checkpoint records |
 | Verification | Host tests, PyBoy, physical GBC testing |
 
+## Beyond the original — a brand-new save system
+
+The original Commodore 64 game did not offer persistent save functionality. For the Game Boy Color version, I wanted to make the experience more suitable for handheld gaming.
+
+A completely new checkpoint and save system was designed and implemented from scratch specifically for this project.
+
+The new functionality includes:
+
+- A dedicated pause menu.
+- Persistent SAVE GAME and LOAD GAME functionality.
+- CONTINUE directly from the startup screen.
+- Restoration of player position, currency, karma and progression state.
+- Full health restoration when loading a checkpoint.
+- Protection against incomplete or corrupted save records.
+- Automatic recovery of the previous valid checkpoint.
+
+The entire checkpoint storage structure occupies just 56 bytes of cartridge SRAM, using two alternating 28-byte records with checksums and commit markers.
+
+The system was verified through automated recovery tests, emulator restart tests and manual testing on a physical Game Boy Color.
+
+This is an original addition to the project, designed to preserve the spirit of the original game while making it more convenient to play on a handheld console.
+
 ## Read the engineering story
 
 - [Development diary](DEVLOG.md) — from C64 reverse engineering to the final hardware-tested candidate.
