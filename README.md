@@ -115,6 +115,31 @@ The goal was to preserve the spirit of the original
 while making the experience more convenient for
 handheld gaming.
 
+
+## Standalone engineering components
+
+Selected independently developed components are
+available with source code and automated tests.
+
+| Component | Description |
+|---|---|
+| [Frame Phase Scheduler](examples/frame-phase/) | Simulation timing and integer interpolation |
+| [Pause State Machine](examples/pause-state/) | Independent input and menu prototype |
+| [Checkpoint Storage](examples/checkpoint-storage/) | Original persistent save system and corruption recovery |
+
+Run all host-side tests:
+
+    ./run-tests.sh
+
+The examples do not require the original game assets
+or the private game ROM.
+
+All three modules passed native C tests with
+AddressSanitizer and UndefinedBehaviorSanitizer.
+
+The standalone SRAM demonstration also compiled
+successfully with GBDK 4.5.0.
+
 ## Read the engineering story
 
 - [Development diary](DEVLOG.md) — from C64 reverse engineering to the final hardware-tested candidate.
