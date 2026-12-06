@@ -10,7 +10,7 @@
 
 **The game that started it all.**
 
-An unofficial, non-commercial fan-port development showcase for *Samurai Warrior: The Battles of Usagi Yojimbo* (1988).
+An unofficial, non-commercial native Game Boy Color fan adaptation of *Samurai Warrior: The Battles of Usagi Yojimbo* (1988).
 
 > From a cassette tape in my older brother's Commodore 64 to a cartridge in my own Game Boy Color, decades later.
 

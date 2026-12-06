@@ -82,4 +82,4 @@ The game that my older brother loaded for me from a cassette tape stayed with me
 
 Some games stay with us forever. This is mine.
 
-*This account is based on the surviving private development records and release audit. Missing early chronology is intentionally left unresolved. The public showcase does not distribute the recovered game content.*
+*This account is based on the surviving private development records and release audit. Missing early chronology is intentionally left unresolved. The repository includes the complete V22.4 source package, reconstructed game resources, reproducible build instructions and a compiled ROM available through GitHub Releases. Third-party content remains subject to the rights of its respective owners.*

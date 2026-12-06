@@ -1,6 +1,6 @@
 # Verification and limitations
 
-The following are historical measurements from the private development logs and release audit. The full game test harness and private fixtures are not distributed here. No claim is made that this documentation-only repository can rebuild the game.
+The following are historical measurements from the private development logs and release audit. The repository includes the V22.4 buildable source package, native regression tests and emulator testing tools. Some historical tests require private reference fixtures that are not included in this source export. The exported source package has been independently compiled and verified to produce a byte-for-byte identical V22.4 ROM.
 
 | Scope | Recorded result |
 |---|---|
