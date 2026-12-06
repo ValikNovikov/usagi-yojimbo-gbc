@@ -18,6 +18,24 @@ An unofficial, non-commercial fan-port development showcase for *Samurai Warrior
 - Includes pause, SRAM save/load and Continue support
 
 
+## Visual showcase
+
+*AI-assisted presentation images based on photographs of my physical Game Boy Color. These illustrations are not unmodified hardware captures.*
+
+<p align="center">
+  <img src="docs/figures/gbc-title.png" width="24%" alt="Title screen">
+  <img src="docs/figures/gbc-gameplay.png" width="24%" alt="Gameplay">
+  <img src="docs/figures/gbc-pause-save.png" width="24%" alt="Pause menu">
+  <img src="docs/figures/gbc-bridge.png" width="24%" alt="Bridge">
+</p>
+
+<p align="center">
+  <img src="docs/figures/gbc-encounter.png" width="24%" alt="Encounter">
+  <img src="docs/figures/gbc-combat.png" width="24%" alt="Combat">
+  <img src="docs/figures/gbc-river.png" width="24%" alt="River">
+  <img src="docs/figures/gbc-forest.png" width="24%" alt="Forest">
+</p>
+
 ## A childhood memory
 
 When I was a little kid, my older brother had a Commodore 64. One day, he loaded a game from a cassette tape for me. That game was Samurai Warrior: The Battles of Usagi Yojimbo — the very first video game I ever played.
@@ -50,25 +68,52 @@ The private V22.4 candidate is a native CGB implementation built with C and GBDK
 
 ## Beyond the original — a brand-new save system
 
-The original Commodore 64 game did not offer persistent save functionality. For the Game Boy Color version, I wanted to make the experience more suitable for handheld gaming.
+The original 1988 Commodore 64 game did not provide
+persistent save functionality.
 
-A completely new checkpoint and save system was designed and implemented from scratch specifically for this project.
+For this Game Boy Color adaptation, an entirely new
+save and checkpoint module was designed and developed
+from scratch.
 
-The new functionality includes:
+### New gameplay features
 
-- A dedicated pause menu.
-- Persistent SAVE GAME and LOAD GAME functionality.
+- Dedicated pause menu.
+- SAVE GAME and LOAD GAME.
 - CONTINUE directly from the startup screen.
-- Restoration of player position, currency, karma and progression state.
-- Full health restoration when loading a checkpoint.
-- Protection against incomplete or corrupted save records.
-- Automatic recovery of the previous valid checkpoint.
+- Persistent progress after powering off the console.
+- Restoration of player position, RYO, KARMA and progression.
+- Full health restoration (9 HP) when loading a checkpoint.
+- Clear feedback when saving is temporarily unavailable.
+- Starting a new game without deleting existing saves.
 
-The entire checkpoint storage structure occupies just 56 bytes of cartridge SRAM, using two alternating 28-byte records with checksums and commit markers.
+### Technical implementation
 
-The system was verified through automated recovery tests, emulator restart tests and manual testing on a physical Game Boy Color.
+| Component | Implementation |
+|---|---|
+| Cartridge controller | MBC5 + RAM + BATTERY |
+| Available SRAM | 8 KiB |
+| Checkpoint records | Two alternating 28-byte records |
+| Total storage | 56 bytes |
+| SRAM utilization | 0.68% |
+| Data integrity | Checksums and commit markers |
+| Recovery | Previous valid checkpoint |
+| Hardware testing | Physical OLED-modded Game Boy Color |
 
-This is an original addition to the project, designed to preserve the spirit of the original game while making it more convenient to play on a handheld console.
+The storage module uses an alternating-record architecture.
+If the newest save becomes incomplete or corrupted,
+the previous valid checkpoint remains available.
+
+Interrupted-write recovery was verified through automated
+tests. Persistent save and load functionality was also
+tested in PyBoy and on physical Game Boy Color hardware.
+
+This is not a feature inherited from the original game.
+It is an entirely new addition developed specifically
+for this project.
+
+The goal was to preserve the spirit of the original
+while making the experience more convenient for
+handheld gaming.
 
 ## Read the engineering story
 
